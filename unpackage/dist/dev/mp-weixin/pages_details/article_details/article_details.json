@@ -1,0 +1,8 @@
+{
+  "disableScroll": true,
+  "enablePullDownRefresh": false,
+  "usingComponents": {
+    "canvasdrawer": "../../wxcomponents/canvasdrawer/canvasdrawer",
+    "ax-top-nav": "../../components/ax-topNav/ax-topNav"
+  }
+}

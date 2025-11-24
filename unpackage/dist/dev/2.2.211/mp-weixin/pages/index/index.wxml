@@ -1,0 +1,1 @@
+<view class="content level1 ind"><view class="progress-box" style="width:100%;flex:1"><view style="display:flex;justify-content:center;margin-bottom:20rpx;color:red"> 加载中,此过程不消耗流量~ </view><progress percent="{{a}}" stroke-width="20" border-radius="20" color="red" duration="1" active="true" backgroundColor="#ecd2cf"/></view></view>

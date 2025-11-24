@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "",
+  "usingComponents": {
+    "ax-top-nav": "../../components/ax-topNav/ax-topNav"
+  }
+}
